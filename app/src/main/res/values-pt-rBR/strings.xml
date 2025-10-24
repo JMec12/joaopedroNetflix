@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetFlix Certo</string>
+    <string name="s_ries">Série</string>
+    <string name="filmes">Filmes</string>
+    <string name="minha_lista">Minha Lista</string>
+    <string name="crime">Crime</string>
+    <string name="m_fia">Máfia</string>
+    <string name="drama">Drama</string>
+    <string name="assistir">Assistir</string>
+    <string name="detalhes">Detalhes</string>
+    <string name="lan_amentos">Lançamentos</string>
+    <string name="minha_lista2">Minha Lista</string>
+</resources>
